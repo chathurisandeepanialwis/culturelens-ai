@@ -13,9 +13,9 @@ Multilingual vision-language models can struggle with cultural context, especial
 CultureLens AI explores a structured way to review those issues, with a particular focus on Sri Lankan linguistic and cultural diversity. The project is inspired by research on CulturalVQA, multilingual model evaluation and culturally grounded visual question answering.
 
 ## Application Screenshots
-<img width="400" height="540" alt="Screenshot 2026-12-19 at 7 54 07 pm" src="https://github.com/user-attachments/assets/9e375746-d2fb-450d-a368-b56c62810f67" />
-<img width="400" height="540" alt="Screenshot 2026-12-19 at 7 53 56 pm" src="https://github.com/user-attachments/assets/690f1a3b-b984-4a96-b2b7-ed1d549f9254" />
-<img width="400" height="540" alt="Screenshot 2026-12-19 at 7 53 48 pm" src="https://github.com/user-attachments/assets/a7fa29bb-3570-4c4e-afb9-999be77fd6b0" />
+<img width="400" alt="Screenshot 2026-12-19 at 7 54 07 pm" src="https://github.com/user-attachments/assets/9e375746-d2fb-450d-a368-b56c62810f67" />
+<img width="400" alt="Screenshot 2026-12-19 at 7 53 56 pm" src="https://github.com/user-attachments/assets/690f1a3b-b984-4a96-b2b7-ed1d549f9254" />
+<img width="400" alt="Screenshot 2026-12-19 at 7 53 48 pm" src="https://github.com/user-attachments/assets/a7fa29bb-3570-4c4e-afb9-999be77fd6b0" />
 
 
 ## Features
