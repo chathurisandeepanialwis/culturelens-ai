@@ -1,0 +1,6 @@
+{
+  "name": "CultureLens AI",
+  "description": "Multimodal research workbench for evaluating culturally grounded visual question-answering datasets in Sinhala, Tamil, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
